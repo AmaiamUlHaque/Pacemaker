@@ -1,6 +1,6 @@
-# SFWRENG/MECHTRON 3K04 - Pacemaker System Design
+# Pacemaker
 
-A comprehensive dual-chamber, rate-adaptive pacemaker system developed for the SFWRENG/MECHTRON 3K04 course project. The system integrates a Simulink-based pacemaker controller running on an FRDM-K64F microcontroller with a Python-based Device Controller-Monitor (DCM) application, implementing clinical-grade bradycardia pacing support across nine operating modes.
+A comprehensive dual-chamber, rate-adaptive pacemaker system developed. The system integrates a Simulink-based pacemaker controller running on an FRDM-K64F microcontroller with a Python-based Device Controller-Monitor (DCM) application, implementing clinical-grade bradycardia pacing support across nine operating modes.
 
 ---
 
@@ -229,6 +229,7 @@ Transmits both programmable parameters and electrocardiogram streaming data to t
 ---
 
 ## 📁 DCM Software Structure
+```
 DCM/
 ├── gui/ # Frontend Display
 │ ├── init.py # Package initialization
@@ -255,7 +256,7 @@ DCM/
 ├── run_dcm.py # Application launcher script
 ├── README_GUI.md # GUI documentation & usage guide
 └── .gitignore # Git ignore rules
-
+```
 
 ---
 
@@ -339,11 +340,11 @@ Each of the 9 modes underwent systematic testing:
 
 ## 🙏 Acknowledgements
 
-- **Course Instructors & TAs** for guidance and support throughout the project
+- **Professor & TAs** for guidance and support throughout the project
 - **Boston Scientific** for the PACEMAKER System Specification (academic use)
 - **NXP** for the FRDM-K64F microcontroller and Simulink support package
 - **HeartView Test Suite** development team for the testing framework
-- **Group 14 Members**: Amaiam Ul Haque, Ayesha Dogar, Diego Verdin, Jumana Ismail, Meghan Garner, Mehr Bagga
+- **Group Members**: Amaiam Ul Haque, Ayesha Dogar, Diego Verdin, Jumana Ismail, Meghan Garner, Mehr Bagga
 
 ---
 
@@ -942,7 +943,7 @@ outputted.</p>
 </table>
 
 <figure>
-<img src=".\attachments\output/media/image1.png"
+<img src="./media/image1.png"
 style="width:6.5in;height:5.90278in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Ref215245777" class="anchor"></span>Figure 1.
@@ -1211,7 +1212,7 @@ coming together in a MUX and then being sent to the DCM using a serial
 transmit block corresponding to the FRDM-K64F.
 
 <figure>
-<img src=".\attachments\output/media/image2.png"
+<img src="./media/image2.png"
 style="width:4.47631in;height:3.57292in"
 alt="A screenshot of a computer program AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266226" class="anchor"></span>Figure 2:
@@ -1226,7 +1227,7 @@ anticipated receiving uint8 data, all parameters that are uint816 or
 single experience byte packing before transmission.
 
 <figure>
-<img src=".\attachments\output/media/image3.png"
+<img src="./media/image3.png"
 style="width:3.40296in;height:5.97917in"
 alt="A diagram of a flowchart AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266227" class="anchor"></span>Figure 3:
@@ -1249,7 +1250,7 @@ behaviour of each mode.
 Description
 
 <figure>
-<img src=".\attachments\output/media/image4.png"
+<img src="./media/image4.png"
 style="width:6.5in;height:2.43264in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266228" class="anchor"></span>Figure 44.
@@ -1264,7 +1265,7 @@ AOO Pacing Mode</p></figcaption>
 Description
 
 <figure>
-<img src=".\attachments\output/media/image5.png"
+<img src="./media/image5.png"
 style="width:6.5in;height:2.13611in"
 alt="A close-up of a computer screen AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266229" class="anchor"></span>Figure 55.
@@ -1279,7 +1280,7 @@ VOO Pacing Mode</p></figcaption>
 Description
 
 <figure>
-<img src=".\attachments\output/media/image6.png"
+<img src="./media/image6.png"
 style="width:6.5in;height:3.42292in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266230" class="anchor"></span>Figure 66.
@@ -1294,7 +1295,7 @@ AAI Pacing Mode</p></figcaption>
 Description
 
 <figure>
-<img src=".\attachments\output/media/image7.png"
+<img src="./media/image7.png"
 style="width:6.5in;height:4.54583in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Ref212541769" class="anchor"></span>Figure 77.
@@ -1309,7 +1310,7 @@ VVI Pacing Mode</p></figcaption>
 Description
 
 <figure>
-<img src=".\attachments\output/media/image8.png"
+<img src="./media/image8.png"
 style="width:6.5in;height:2.15625in" />
 <figcaption><p><span id="_Toc215266232" class="anchor"></span>Figure 88.
 AOOR Pacing Mode</p></figcaption>
@@ -1323,7 +1324,7 @@ AOOR Pacing Mode</p></figcaption>
 Description
 
 <figure>
-<img src=".\attachments\output/media/image9.png"
+<img src="./media/image9.png"
 style="width:6.5in;height:2.14583in" />
 <figcaption><p><span id="_Toc215266233" class="anchor"></span>Figure 99.
 VOOR Pacing Mode</p></figcaption>
@@ -1337,7 +1338,7 @@ VOOR Pacing Mode</p></figcaption>
 Description
 
 <figure>
-<img src=".\attachments\output/media/image10.png"
+<img src="./media/image10.png"
 style="width:6.5in;height:3.34375in" />
 <figcaption><p>Figure 10. AAIR Pacing Mode</p></figcaption>
 </figure>
@@ -1350,7 +1351,7 @@ style="width:6.5in;height:3.34375in" />
 Description
 
 <figure>
-<img src=".\attachments\output/media/image11.png"
+<img src="./media/image11.png"
 style="width:6.6875in;height:4.6875in" />
 <figcaption><p><span id="_Toc215266234" class="anchor"></span>Figure
 1110. VVIR Pacing Mode</p></figcaption>
@@ -1364,7 +1365,7 @@ style="width:6.6875in;height:4.6875in" />
 Description
 
 <figure>
-<img src=".\attachments\output/media/image12.png"
+<img src="./media/image12.png"
 style="width:6.5in;height:4.29167in" />
 <figcaption><p>Figure 13. DDDR Pacing Mode</p></figcaption>
 </figure>
@@ -1393,7 +1394,7 @@ sterilized byte stream for transmission over UART so the DCM can read
 the pacemaker’s current state.
 
 <figure>
-<img src=".\attachments\output/media/image13.png"
+<img src="./media/image13.png"
 style="width:6.5in;height:3.03819in"
 alt="A diagram of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266235" class="anchor"></span>Figure
@@ -1465,25 +1466,25 @@ providing a several standardized functions that although do not interact
 with the hardware for this deliverable will be used as the direct link
 in the upcoming deliverable.
 
-<img src=".\attachments\output/media/image14.png"
-style="width:2.99in;height:1.62917in" /><img src=".\attachments\output/media/image15.png"
+<img src="./media/image14.png"
+style="width:2.99in;height:1.62917in" /><img src="./media/image15.png"
 style="width:2.97917in;height:1.60417in" />
 
-<img src=".\attachments\output/media/image16.png"
-style="width:3.01786in;height:1.625in" /><img src=".\attachments\output/media/image17.png"
+<img src="./media/image16.png"
+style="width:3.01786in;height:1.625in" /><img src="./media/image17.png"
 style="width:3.02819in;height:1.63542in" />
 
-<img src=".\attachments\output/media/image18.png"
+<img src="./media/image18.png"
 style="width:3.18148in;height:1.69271in" />,
-<img src=".\attachments\output/media/image19.png"
+<img src="./media/image19.png"
 style="width:3.09431in;height:1.65625in" />
 
-<img src=".\attachments\output/media/image20.png"
-style="width:3.125in;height:1.69271in" /><img src=".\attachments\output/media/image21.png"
+<img src="./media/image20.png"
+style="width:3.125in;height:1.69271in" /><img src="./media/image21.png"
 style="width:3.16406in;height:1.71893in" />
 
-<img src=".\attachments\output/media/image22.png"
-style="width:3.08812in;height:1.66778in" /><img src=".\attachments\output/media/image23.png"
+<img src="./media/image22.png"
+style="width:3.08812in;height:1.66778in" /><img src="./media/image23.png"
 style="width:3.09722in;height:1.6727in" />
 
 15, 16, 17, 18, 19, 20, 21, 22, 23, & 24: Full DCM User Interface
@@ -1980,7 +1981,7 @@ BPM.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image24.png"
+<img src="./media/image24.png"
 style="width:6.5in;height:2.72917in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p>Figure 25. AOO Test Case 1</p></figcaption>
@@ -2012,7 +2013,7 @@ BPM.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image25.png"
+<img src="./media/image25.png"
 style="width:6.5in;height:2.70833in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266236" class="anchor"></span>Figure
@@ -2045,7 +2046,7 @@ BPM.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image26.png"
+<img src="./media/image26.png"
 style="width:6.5in;height:2.71875in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266237" class="anchor"></span>Figure
@@ -2078,7 +2079,7 @@ BPM.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image27.png"
+<img src="./media/image27.png"
 style="width:6.5in;height:2.72917in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266238" class="anchor"></span>Figure
@@ -2111,7 +2112,7 @@ BPM.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image28.png"
+<img src="./media/image28.png"
 style="width:6.5in;height:2.72917in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266239" class="anchor"></span>Figure
@@ -2142,7 +2143,7 @@ atrium not pacing at all, and pace regardless.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image29.png"
+<img src="./media/image29.png"
 style="width:6.5in;height:2.70833in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266240" class="anchor"></span>Figure
@@ -2177,7 +2178,7 @@ the lower rate limit and does not follow a desired rate.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image24.png"
+<img src="./media/image24.png"
 style="width:6.5in;height:2.72917in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p>Figure 31. AOO Test Case 7</p></figcaption>
@@ -2220,7 +2221,7 @@ BPM.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image30.png"
+<img src="./media/image30.png"
 style="width:6.5in;height:2.70833in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266241" class="anchor"></span>Figure
@@ -2253,7 +2254,7 @@ BPM.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image31.png"
+<img src="./media/image31.png"
 style="width:6.5in;height:2.70833in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266242" class="anchor"></span>Figure
@@ -2286,7 +2287,7 @@ BPM.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image32.png"
+<img src="./media/image32.png"
 style="width:6.5in;height:2.72917in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266243" class="anchor"></span>Figure
@@ -2319,7 +2320,7 @@ BPM.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image33.png"
+<img src="./media/image33.png"
 style="width:6.5in;height:2.69792in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p>Figure 35. VOO Test Case 4</p></figcaption>
@@ -2351,7 +2352,7 @@ BPM.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image34.png"
+<img src="./media/image34.png"
 style="width:6.5in;height:2.69792in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266244" class="anchor"></span>Figure
@@ -2382,7 +2383,7 @@ heart’s ventricle not pacing at all, and pace regardless.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image35.png"
+<img src="./media/image35.png"
 style="width:6.5in;height:2.69792in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266245" class="anchor"></span>Figure
@@ -2419,7 +2420,7 @@ rate.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image30.png"
+<img src="./media/image30.png"
 style="width:6.5in;height:2.70833in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p>Figure 38. VOO Test Case 7</p></figcaption>
@@ -2460,7 +2461,7 @@ rate of 60 BPM ensuring the atrial does not pace.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image36.png"
+<img src="./media/image36.png"
 style="width:6.5in;height:2.69792in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266246" class="anchor"></span>Figure
@@ -2494,7 +2495,7 @@ not pace.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image37.png"
+<img src="./media/image37.png"
 style="width:6.5in;height:2.66667in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266247" class="anchor"></span>Figure
@@ -2527,7 +2528,7 @@ BPM ensuring the atrial does not pace.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image38.png"
+<img src="./media/image38.png"
 style="width:6.5in;height:3.125in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266248" class="anchor"></span>Figure
@@ -2560,7 +2561,7 @@ is below the lower rate limit ensuring the atrial does pace.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image39.png"
+<img src="./media/image39.png"
 style="width:6.5in;height:2.71875in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266249" class="anchor"></span>Figure
@@ -2594,7 +2595,7 @@ pace.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image40.png"
+<img src="./media/image40.png"
 style="width:6.5in;height:2.71875in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266250" class="anchor"></span>Figure
@@ -2627,7 +2628,7 @@ pacing at all, ensuring the pacemaker’s atrial does pace.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image41.png"
+<img src="./media/image41.png"
 style="width:6.5in;height:2.71875in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266251" class="anchor"></span>Figure
@@ -2664,7 +2665,7 @@ rate.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image36.png"
+<img src="./media/image36.png"
 style="width:6.5in;height:2.69792in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p>Figure 45. AAI Test Case 7</p></figcaption>
@@ -2701,7 +2702,7 @@ rate of 60 BPM ensuring the ventricle does not pace.
 **Actual output**:
 
 <figure>
-<img src=".\attachments\output/media/image42.png"
+<img src="./media/image42.png"
 style="width:6.5in;height:2.72917in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266252" class="anchor"></span>Figure
@@ -2735,7 +2736,7 @@ ensuring the ventricle does not pace.
 **Actual output**:
 
 <figure>
-<img src=".\attachments\output/media/image43.png"
+<img src="./media/image43.png"
 style="width:6.5in;height:2.70833in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266253" class="anchor"></span>Figure
@@ -2768,7 +2769,7 @@ BPM ensuring the ventricle does not pace.
 **Actual output**:
 
 <figure>
-<img src=".\attachments\output/media/image44.png"
+<img src="./media/image44.png"
 style="width:6.5in;height:2.70833in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266254" class="anchor"></span>Figure
@@ -2801,7 +2802,7 @@ is below the lower rate limit ensuring the ventricle does pace.
 **Actual output**:
 
 <figure>
-<img src=".\attachments\output/media/image45.png"
+<img src="./media/image45.png"
 style="width:6.5in;height:2.71875in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266255" class="anchor"></span>Figure
@@ -2835,7 +2836,7 @@ rate of 60 BPM ensuring the ventricle does not pace.
 **Actual output**:
 
 <figure>
-<img src=".\attachments\output/media/image46.png"
+<img src="./media/image46.png"
 style="width:6.5in;height:2.72917in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266256" class="anchor"></span>Figure
@@ -2866,7 +2867,7 @@ rate of 60 BPM ensuring the ventricle does not pace.
 **Actual output**:
 
 <figure>
-<img src=".\attachments\output/media/image47.png"
+<img src="./media/image47.png"
 style="width:6.5in;height:2.72917in"
 alt="A screenshot of a graph AI-generated content may be incorrect." />
 <figcaption><p><span id="_Toc215266257" class="anchor"></span>Figure
@@ -2902,7 +2903,7 @@ rate.
 **Actual output:**
 
 <figure>
-<img src=".\attachments\output/media/image42.png"
+<img src="./media/image42.png"
 style="width:6.5in;height:2.72917in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p>Figure 52. VVI Test Case 7</p></figcaption>
@@ -2950,7 +2951,7 @@ heart a chance, the pacemaker ignores it and paces accordingly at
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image48.png"
+<img src="./media/image48.png"
 style="width:6.5in;height:2.78125in" />*Figure 53. AOOR Test Case 1*
 
 **Result:** Pass. The actual output matches the expected, as the
@@ -2983,7 +2984,7 @@ desired 60 BPM rate.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image49.png"
+<img src="./media/image49.png"
 style="width:6.5in;height:2.72917in" />
 
 *Figure 54. AOOR Test Case 2*
@@ -3018,7 +3019,7 @@ desired rate.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image50.png"
+<img src="./media/image50.png"
 style="width:6.5in;height:2.79167in" />*Figure 55. AOOR Test Case 3*
 
 **Result:** Pass. The actual output matches the expected, as the
@@ -3051,7 +3052,7 @@ of the desired resting rate.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image51.png"
+<img src="./media/image51.png"
 style="width:6.5in;height:2.76042in" />*Figure 56. AOOR Test Case 4*
 
 **Result:** Pass. The actual output matches the expected, as the
@@ -3085,7 +3086,7 @@ of the desired rate.
 **Actual output:**
 
 <span id="_Toc215266258"
-class="anchor"></span><img src=".\attachments\output/media/image52.png"
+class="anchor"></span><img src="./media/image52.png"
 style="width:6.5in;height:2.71875in" />*Figure 57*34*. AOOR Test Case 5*
 
 **Result:** Pass. The actual output matches the expected, as the
@@ -3115,7 +3116,7 @@ atrium not pacing at all, and pace regardless at the desired heart rate.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image53.png"
+<img src="./media/image53.png"
 style="width:6.5in;height:2.77083in" />
 
 *Figure 58. AOOR Test Case 6*
@@ -3177,21 +3178,21 @@ rate whether it's less than, equal to, or greater than the desired rate.
 
 **8.1:**
 
-> <img src=".\attachments\output/media/image54.png"
+> <img src="./media/image54.png"
 > style="width:6.5in;height:3.25in" />
 
 *Figure 59. AOOR Test Case 8.1*
 
 8.2:
 
-<img src=".\attachments\output/media/image55.png"
+<img src="./media/image55.png"
 style="width:6.5in;height:3.23958in" />
 
 *Figure 60. AOOR Test Case 8.2*
 
 8.3:
 
-<img src=".\attachments\output/media/image56.png"
+<img src="./media/image56.png"
 style="width:6.5in;height:3.19792in" />
 
 *Figure 61. AOOR Test Case 8.3*
@@ -3248,21 +3249,21 @@ rate whether it's less than, equal to, or greater than the desired rate.
 
 **9.1:**
 
-> <img src=".\attachments\output/media/image57.png"
+> <img src="./media/image57.png"
 > style="width:6.5in;height:3.19792in" />
 
 *Figure 62. AOOR Test Case 9.1*
 
 9.2:
 
-<img src=".\attachments\output/media/image58.png"
+<img src="./media/image58.png"
 style="width:6.5in;height:3.22917in" />
 
 *Figure 63. AOOR Test Case 9.2*
 
 9.3:
 
-<img src=".\attachments\output/media/image59.png"
+<img src="./media/image59.png"
 style="width:6.5in;height:3.21875in" />
 
 *Figure 64. AOOR Test Case 9.3*
@@ -3317,21 +3318,21 @@ rate whether it's less than, equal to, or greater than the desired rate.
 
 10.1:
 
-<img src=".\attachments\output/media/image60.png"
+<img src="./media/image60.png"
 style="width:6.5in;height:3.20833in" />
 
 *Figure 65. AOOR Test Case 10.1*
 
 10.2:
 
-> <img src=".\attachments\output/media/image61.png"
+> <img src="./media/image61.png"
 > style="width:6.5in;height:3.25in" />
 
 *Figure 66. AOOR Test Case 10.2*
 
 10.3:
 
-> <img src=".\attachments\output/media/image62.png"
+> <img src="./media/image62.png"
 > style="width:6.5in;height:3.21875in" />
 
 *Figure 67. AOOR Test Case 10.3*
@@ -3384,7 +3385,7 @@ Jogging (4), & Running (6)
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image63.png"
+<img src="./media/image63.png"
 style="width:6.5in;height:3.21875in" />
 
 *Figure 68. AOOR Test Case 11*
@@ -3428,7 +3429,7 @@ desired rate 60 BPM.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image64.png"
+<img src="./media/image64.png"
 style="width:6.5in;height:2.70833in" />
 
 *Figure 69. VOOR Test Case 1*
@@ -3460,7 +3461,7 @@ desired rate of 60 BPM.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image65.png"
+<img src="./media/image65.png"
 style="width:6.5in;height:2.76042in" />
 
 *Figure 70. VOOR Test Case 2*
@@ -3493,7 +3494,7 @@ desired rate of 60 BPM.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image66.png"
+<img src="./media/image66.png"
 style="width:6.5in;height:2.61458in" />
 
 *Figure 71. VOOR Test Case 3*
@@ -3526,7 +3527,7 @@ desired rate 60 BPM.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image67.png"
+<img src="./media/image67.png"
 style="width:6.5in;height:2.70833in" />
 
 *Figure 72. VOOR Test Case 4*
@@ -3559,7 +3560,7 @@ desired rate of 60 BPM.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image68.png"
+<img src="./media/image68.png"
 style="width:6.5in;height:2.79167in" />
 
 *Figure 73. VOOR Test Case 5*
@@ -3591,7 +3592,7 @@ of 60 BPM.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image69.png"
+<img src="./media/image69.png"
 style="width:6.5in;height:2.84375in" />
 
 *Figure 74. VOOR Test Case 6*
@@ -3649,17 +3650,17 @@ equal to, or greater than the desired rate.
 
 **8.1:**
 
-<img src=".\attachments\output/media/image70.png"
+<img src="./media/image70.png"
 style="width:6.5in;height:3.22917in" />*Figure 76. VOOR Test Case 8.1*
 
-**8.2:** <img src=".\attachments\output/media/image71.png"
+**8.2:** <img src="./media/image71.png"
 style="width:6.5in;height:3.20833in" />
 
 *Figure 77. VOOR Test Case 8.2*
 
 **8.3:**
 
-<img src=".\attachments\output/media/image72.png"
+<img src="./media/image72.png"
 style="width:6.5in;height:3.20833in" />
 
 *Figure 78. VOOR Test Case 8.3*
@@ -3713,21 +3714,21 @@ to, or greater than the desired rate.
 
 **9.1:**
 
-<img src=".\attachments\output/media/image73.png"
+<img src="./media/image73.png"
 style="width:6.5in;height:3.22917in" />
 
 *Figure 80. VOOR Test Case 9.1*
 
 **9.2:**
 
-<img src=".\attachments\output/media/image74.png"
+<img src="./media/image74.png"
 style="width:6.5in;height:3.19792in" />
 
 *Figure 81. VOOR Test Case 9.2*
 
 9.3
 
-<img src=".\attachments\output/media/image75.png"
+<img src="./media/image75.png"
 style="width:6.5in;height:3.22917in" />
 
 *Figure 82. VOOR Test Case 9.3*
@@ -3783,21 +3784,21 @@ to, or greater than the desired rate.
 
 **10.1**
 
-<img src=".\attachments\output/media/image70.png"
+<img src="./media/image70.png"
 style="width:6.5in;height:3.22917in" />
 
 *Figure 83. VOOR Test Case 10.1*
 
 **10.2**
 
-<img src=".\attachments\output/media/image76.png"
+<img src="./media/image76.png"
 style="width:6.5in;height:3.22917in" />
 
 *Figure 84. VOOR Test Case 10.2*
 
 **10.3**
 
-<img src=".\attachments\output/media/image77.png"
+<img src="./media/image77.png"
 style="width:6.5in;height:3.21875in" />
 
 *Figure 85. VOOR Test Case 10.3*
@@ -3852,7 +3853,7 @@ Jogging (4), & Running (6)
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image78.png"
+<img src="./media/image78.png"
 style="width:6.5in;height:3.19792in" />
 
 *Figure 85. VOOR Test Case 11*
@@ -3893,7 +3894,7 @@ rate of 60 BPM ensuring the atrial does not pace.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image79.png"
+<img src="./media/image79.png"
 title="A screenshot of a computer
 
 AI-generated content may be incorrect."
@@ -3929,7 +3930,7 @@ does not pace.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image80.png"
+<img src="./media/image80.png"
 title="A screenshot of a graph
 
 AI-generated content may be incorrect."
@@ -3964,7 +3965,7 @@ BPM ensuring the atrial does not pace.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image81.png"
+<img src="./media/image81.png"
 title="A screenshot of a computer
 
 AI-generated content may be incorrect."
@@ -3998,7 +3999,7 @@ rate of 60BPM.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image82.png"
+<img src="./media/image82.png"
 title="A screenshot of a graph
 
 AI-generated content may be incorrect."
@@ -4034,7 +4035,7 @@ pace.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image83.png"
+<img src="./media/image83.png"
 title="A screenshot of a computer
 
 AI-generated content may be incorrect."
@@ -4069,7 +4070,7 @@ pacing at all, ensuring the pacemaker’s atrial does pace.
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image84.png"
+<img src="./media/image84.png"
 title="A screenshot of a graph
 
 AI-generated content may be incorrect."
@@ -4128,14 +4129,14 @@ rate
 
 **Actual output:**
 
-8.1 <img src=".\attachments\output/media/image85.png"
+8.1 <img src="./media/image85.png"
 style="width:6.5in;height:3.18264in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />8.2
 
-<img src=".\attachments\output/media/image86.png"
+<img src="./media/image86.png"
 style="width:6.5in;height:3.25in" />8.3
 
-<img src=".\attachments\output/media/image87.png"
+<img src="./media/image87.png"
 style="width:6.5in;height:3.21875in" />
 
 **Result:** Pass. The pacemaker behaves correctly by pacing only when
@@ -4185,19 +4186,19 @@ when the natural rate is equal to or greater than the desired rate.
 
 9.1
 
-<img src=".\attachments\output/media/image85.png"
+<img src="./media/image85.png"
 style="width:6.5in;height:3.18264in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 
 9.2
 
-<img src=".\attachments\output/media/image88.png"
+<img src="./media/image88.png"
 style="width:6.5in;height:3.21667in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 
 9.3
 
-<img src=".\attachments\output/media/image89.png"
+<img src="./media/image89.png"
 style="width:6.5in;height:3.22917in" />
 
 **Result:** Pass. The pacemaker paces at 63 BPM only when needed, and
@@ -4250,19 +4251,19 @@ to, or greater than the desired rate.
 
 **10.1:**
 
-<img src=".\attachments\output/media/image85.png"
+<img src="./media/image85.png"
 style="width:6.5in;height:3.18264in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 
 10.2:
 
-<img src=".\attachments\output/media/image90.png"
+<img src="./media/image90.png"
 style="width:6.5in;height:3.22639in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 
 10.3:
 
-<img src=".\attachments\output/media/image87.png"
+<img src="./media/image87.png"
 style="width:6.5in;height:3.21875in" />
 
 **Result:** Pass. The pacemaker ventricular paces consistently at the
@@ -4318,7 +4319,7 @@ Jogging (4), & Running (6)
 
 **Actual output:**
 
-<img src=".\attachments\output/media/image91.png"
+<img src="./media/image91.png"
 style="width:6.5in;height:3.22917in" />
 
 **Result:** Pass. The pacemaker correctly adapts the atrium pacing rate
@@ -4353,7 +4354,7 @@ rate of 60 BPM ensuring the ventricle does not pace.
 
 **Actual output**:
 
-<img src=".\attachments\output/media/image92.png"
+<img src="./media/image92.png"
 title="A screenshot of a computer
 
 AI-generated content may be incorrect."
@@ -4389,7 +4390,7 @@ ensuring the ventricle does not pace.
 
 **Actual output**:
 
-<img src=".\attachments\output/media/image93.png"
+<img src="./media/image93.png"
 title="A screenshot of a graph
 
 AI-generated content may be incorrect."
@@ -4424,7 +4425,7 @@ BPM ensuring the ventricle does not pace.
 
 **Actual output**:
 
-<img src=".\attachments\output/media/image94.png"
+<img src="./media/image94.png"
 title="A screenshot of a graph
 
 AI-generated content may be incorrect."
@@ -4459,7 +4460,7 @@ which is below the lower rate limit ensuring the ventricle does pace.
 
 **Actual output**:
 
-<img src=".\attachments\output/media/image95.png"
+<img src="./media/image95.png"
 title="A screenshot of a graph
 
 AI-generated content may be incorrect."
@@ -4495,7 +4496,7 @@ rate of 60 BPM ensuring the ventricle does not pace.
 
 **Actual output**:
 
-<img src=".\attachments\output/media/image96.png"
+<img src="./media/image96.png"
 title="A screenshot of a graph
 
 AI-generated content may be incorrect."
@@ -4530,7 +4531,7 @@ rate of 60 BPM ensuring the ventricle does not pace.
 
 **Actual output**:
 
-<img src=".\attachments\output/media/image97.png"
+<img src="./media/image97.png"
 title="A screenshot of a graph
 
 AI-generated content may be incorrect."
@@ -4592,18 +4593,18 @@ Actual output:
 
 8.1:
 
-<img src=".\attachments\output/media/image98.png"
+<img src="./media/image98.png"
 style="width:6.5in;height:3.21458in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 
 8.2:
 
-<img src=".\attachments\output/media/image99.png"
+<img src="./media/image99.png"
 style="width:6.5in;height:3.22917in" />
 
 8.3:
 
-<img src=".\attachments\output/media/image100.png"
+<img src="./media/image100.png"
 style="width:6.5in;height:3.25in" />
 
 **Result:**  
@@ -4658,18 +4659,18 @@ Actual Output:
 
 9.1:
 
-<img src=".\attachments\output/media/image101.png"
+<img src="./media/image101.png"
 style="width:6.5in;height:3.22986in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 
 9.2:
 
-<img src=".\attachments\output/media/image102.png"
+<img src="./media/image102.png"
 style="width:6.5in;height:3.22917in" />
 
 9.3:
 
-<img src=".\attachments\output/media/image103.png"
+<img src="./media/image103.png"
 style="width:6.5in;height:3.22917in" />
 
 Result:  
@@ -4733,18 +4734,18 @@ Actual Outcome:
 
 10.1:
 
-<img src=".\attachments\output/media/image98.png"
+<img src="./media/image98.png"
 style="width:6.5in;height:3.21458in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 
 10.2:
 
-<img src=".\attachments\output/media/image104.png"
+<img src="./media/image104.png"
 style="width:6.5in;height:3.21875in" />
 
 10.3:
 
-<img src=".\attachments\output/media/image105.png"
+<img src="./media/image105.png"
 style="width:6.5in;height:3.21875in" />
 
 Result:  
@@ -4801,7 +4802,7 @@ Jogging (4), & Running (6)
 
 Actual output:
 
-<img src=".\attachments\output/media/image106.png"
+<img src="./media/image106.png"
 style="width:6.5in;height:3.23958in" />
 
 Result:
@@ -4835,7 +4836,7 @@ according to the updated AV Delay.
 
 Actual output:
 
-<img src=".\attachments\output/media/image107.png"
+<img src="./media/image107.png"
 style="width:6.5in;height:3.23958in" />
 
 Result:  
@@ -4865,7 +4866,7 @@ clear sequential AP followed by VP.
 
 Actual output:
 
-<img src=".\attachments\output/media/image108.png"
+<img src="./media/image108.png"
 style="width:6.5in;height:3.23403in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 
@@ -4894,7 +4895,7 @@ activity arrives on time, resulting in A PACE and V SENSE.
 
 Actual output:
 
-<img src=".\attachments\output/media/image109.png"
+<img src="./media/image109.png"
 style="width:6.5in;height:3.23194in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 
@@ -4926,7 +4927,7 @@ paces the ventricle, resulting in V PACE.
 
 Actual output:
 
-<img src=".\attachments\output/media/image110.png"
+<img src="./media/image110.png"
 style="width:6.5in;height:3.23958in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 
@@ -4957,7 +4958,7 @@ HeartView should show A SENSE and V SENSE with no pacing spikes.
 
 Actual output:
 
-<img src=".\attachments\output/media/image111.png"
+<img src="./media/image111.png"
 style="width:6.5in;height:3.23958in"
 alt="A screenshot of a computer AI-generated content may be incorrect." />
 
@@ -4981,8 +4982,8 @@ Expected Output:
 
 Actual Output:
 
-<img src=".\attachments\output/media/image112.png"
-style="width:6.5in;height:4in" /><img src=".\attachments\output/media/image113.png"
+<img src="./media/image112.png"
+style="width:6.5in;height:4in" /><img src="./media/image113.png"
 style="width:6.5in;height:4in" />
 
 **Result:** Pass.
@@ -5000,11 +5001,8 @@ All of this shows the pacemaker rate adaptive responds correctly where
 it slows down or speeds up depending on the configured Reaction Time and
 Recovery Time values.
 
-## GenAI Usage
 
-Throughout the development of the Simulink Model and DCM, generative AI
-tools were not used.
 
-# <img src=".\attachments\output/media/image114.png"
+<img src="./media/image114.png"
 style="width:7.66969in;height:5.37288in"
 alt="A group of white circles with black text AI-generated content may be incorrect." />4 Assurance Case 
